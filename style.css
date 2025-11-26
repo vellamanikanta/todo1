@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+.todo-bg-container{
+    background-color:rgb(229, 231, 231);
+
+    
+}
+.todo-heading{
+    font-family:"roboto";
+    font-weight:500;
+    text-align:center;
+}
+.create-task-heading{
+    font-family:"roboto";
+    font-weight:bold;
+    font-size:30px;
+}
+.sub-in-heading{
+    font-weight:500;
+}
+.input-text{
+    height:60px;
+    border:1px solid black;
+    border-radius:10px;
+    padding:30px;
+    margin-bottom:18px;
+    margin-top:10px;
+}
+.my-task-heading{
+    font-family:"roboto";
+    font-weight:bold;
+    font-size:30px;
+    margin-top:40px;
+}
+.todo-items-container{
+    margin:0px;
+    padding:0px;
+}
+.list-type{
+    list-style-type:none;
+}
+.check-box{
+    height:30px;
+    width:24px;
+    margin-top:4px;
+
+}
+.label-container{
+    height:40px;
+    background-color:lightcyan;
+    border-radius:7px;
+    width:500px;
+    margin-left:10px;
+    border-left:5px solid blue;
+    padding:8px;
+    margin-bottom:10px;
+}
+.label-element{
+    font-family:"roboto";
+    font-weight:500;
+    font-size:18px;
+    padding-left:10px;
+    padding-bottom:5px;
+    width:82%;
+    margin:0px;
+
+
+}
+.delete-container{
+    text-align:right;
+    width:18%;
+
+    
+}
+.delete-icon{
+    padding:8px;
+}
+
+.checked{
+    text-decoration: line-through;
+}
+
